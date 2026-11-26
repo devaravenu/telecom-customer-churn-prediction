@@ -1,0 +1,24 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Trained model (may be large; include only if you intend to share it)
+churn_model.joblib
+
+# Local dataset and generated customer-level predictions
+telecom_churn_data.csv
+No_Churn_Telecom_Final_Predictions.csv
+No_Churn_Telecom_Marketing_Predictions.csv
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment and OS files
+.env
+.DS_Store
+Thumbs.db
